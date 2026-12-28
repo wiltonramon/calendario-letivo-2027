@@ -73,16 +73,16 @@ button.dia { cursor: pointer; }
 }
 
 /* Impressão: uma única folha A4 */
-@page { size: A4 portrait; margin: 7mm; }
+@page { size: A4 portrait; margin: 10mm; }
 @media print {
   * { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
-  body { position: relative; max-width: none; width: 196mm; height: 280mm; padding: 0; margin: 0; font-size: 8.2pt; line-height: 3.2mm; overflow: hidden; }
-  .topo { display: grid; grid-template-columns: 58mm 1fr 58mm; gap: 0; height: 16mm; justify-items: stretch; }
+  body { position: relative; max-width: none; width: 190mm; height: 276mm; padding: 0; margin: 0; font-size: 8.2pt; line-height: 3.2mm; overflow: hidden; }
+  .topo { display: grid; grid-template-columns: 54mm 1fr 54mm; gap: 0; height: 16mm; justify-items: stretch; }
   .acoes { display: none; }
   .marca { gap: 1.5mm; } .marca img { height: 13mm; }
   .secretaria { font-size: 5pt; padding-right: 1.5mm; } .prefeitura { font-size: 4pt; } .prefeitura strong { font-size: 13pt; }
-  h1 { font-size: 14pt; white-space: nowrap; } .titulo p { font-size: 8pt; margin-top: 1mm; } .titulo a { text-decoration: none; }
-  .meses { grid-template-columns: repeat(3, 63mm); justify-content: space-between; gap: 1.2mm 0; margin-top: 1mm; }
+  h1 { font-size: 14pt; white-space: nowrap; } .titulo p { font-size: 7.8pt; margin-top: 1mm; white-space: nowrap; } .titulo a { text-decoration: none; }
+  .meses { grid-template-columns: repeat(3, 61.5mm); justify-content: space-between; gap: 1.2mm 0; margin-top: 1mm; }
   .ultimos { gap: 0; }
   h2 { font-size: 9pt; padding: 0; line-height: 3.5mm; } .resumo { font-size: 7.4pt; padding: 0; line-height: 3.05mm; }
   .grade { gap: .2mm; border-width: .2mm; }
@@ -90,7 +90,7 @@ button.dia { cursor: pointer; }
   .dia { font-size: 7.8pt; min-height: 0; height: 3.05mm; }
   .dia.hoje { box-shadow: none; font-weight: 400; }
   .eventos { padding: 0; } .eventos li { padding: 0 .6mm; border-radius: 0; font-size: 7.4pt; letter-spacing: -.01em; }
-  .legenda { position: absolute; left: 67.5mm; bottom: 5mm; width: 61mm; margin: 0; display: grid; grid-template-columns: 1.25fr 1fr; gap: .5mm 1mm; font-size: 6.8pt; line-height: 3mm; }
+  .legenda { position: absolute; left: 64.25mm; bottom: 5mm; width: 61.5mm; margin: 0; display: grid; grid-template-columns: 1.25fr 1fr; gap: .5mm 1mm; font-size: 6.8pt; line-height: 3mm; }
   .legenda li { gap: 1mm; white-space: nowrap; } .legenda i { width: 5mm; height: 3mm; }
   .rodape { position: absolute; bottom: 0; left: 0; right: 0; margin: 0; font-size: 6pt; line-height: 2.5mm; }
 }
