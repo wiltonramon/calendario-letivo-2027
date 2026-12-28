@@ -1,0 +1,28 @@
+{
+  "titulo": "Calendário 2028",
+  "subtitulo": "Modelo com feriados nacionais",
+  "arquivo": "Calendario 2028",
+  "periodo": { "inicio": "01/01/2028", "fim": "31/12/2028" },
+  "categorias": {
+    "feriado": { "nome": "Feriado nacional", "cor": "#E8504F" },
+    "facultativo": { "nome": "Ponto facultativo", "cor": "#F0A35E" },
+    "evento": { "nome": "Evento", "cor": "#5DBDEB" }
+  },
+  "eventos": [
+    { "data": "01/01/2028", "texto": "Confraternização Universal", "categoria": "feriado" },
+    { "data": "28/02/2028", "texto": "Carnaval", "categoria": "facultativo" },
+    { "data": "29/02/2028", "texto": "Carnaval", "categoria": "facultativo" },
+    { "data": "01/03/2028", "texto": "Quarta-feira de Cinzas (até 14h)", "categoria": "facultativo" },
+    { "data": "14/04/2028", "texto": "Sexta-feira da Paixão", "categoria": "feriado" },
+    { "data": "21/04/2028", "texto": "Tiradentes", "categoria": "feriado" },
+    { "data": "01/05/2028", "texto": "Dia do Trabalho", "categoria": "feriado" },
+    { "data": "15/06/2028", "texto": "Corpus Christi", "categoria": "facultativo" },
+    { "data": "10/07/2028", "ate": "14/07/2028", "texto": "Exemplo de evento com vários dias", "categoria": "evento" },
+    { "data": "07/09/2028", "texto": "Independência do Brasil", "categoria": "feriado" },
+    { "data": "12/10/2028", "texto": "Nossa Senhora Aparecida", "categoria": "feriado" },
+    { "data": "02/11/2028", "texto": "Finados", "categoria": "feriado" },
+    { "data": "15/11/2028", "texto": "Proclamação da República", "categoria": "feriado" },
+    { "data": "20/11/2028", "texto": "Dia da Consciência Negra", "categoria": "feriado" },
+    { "data": "25/12/2028", "texto": "Natal", "categoria": "feriado" }
+  ]
+}

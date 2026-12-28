@@ -3,38 +3,32 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Calendário Letivo 2027 - Jaguaruana</title>
+  <title>Calendário Letivo 2027</title>
   <meta name="description" content="Calendário Letivo 2027 da rede municipal de Jaguaruana, com dias letivos, feriados, recessos e eventos.">
-  <link rel="icon" href="brasao.svg" type="image/svg+xml">
+  <link rel="icon" href="imagens/brasao.svg" type="image/svg+xml">
   <link rel="stylesheet" href="estilo.css">
 </head>
 <body>
   <header class="topo">
-    <div class="marca">
-      <span class="secretaria">Secretaria de<br>Educação</span>
-      <img src="brasao.svg" alt="Brasão de Jaguaruana" width="46" height="60">
-      <span class="prefeitura">Prefeitura de<strong>Jaguaruana</strong></span>
-    </div>
+    <div class="marca" id="marca"></div>
     <div class="titulo">
-      <h1>Calendário Letivo 2027</h1>
-      <p>CNPJ: 07.615.750/0001-17 - E-mail: <a href="mailto:semej@jaguaruana.ce.gov.br">semej@jaguaruana.ce.gov.br</a></p>
+      <h1 id="titulo"></h1>
+      <p id="subtitulo"></p>
     </div>
     <div class="acoes">
-      <a class="botao principal" href="CALENDARIO_LETIVO_2027.pdf" download>Baixar PDF</a>
-      <button class="botao" id="imprimir" type="button">Imprimir</button>
+      <button class="botao principal" id="baixar" type="button" disabled>Baixar PDF</button>
+      <button class="botao" id="imprimir" type="button" disabled>Imprimir</button>
     </div>
   </header>
 
+  <div class="aviso" id="aviso" role="alert"></div>
   <ul class="legenda" id="legenda" aria-label="Legenda"></ul>
   <main class="meses" id="meses"></main>
-  <noscript><p>Ative o JavaScript para ver o calendário ou use o botão Baixar PDF.</p></noscript>
+  <noscript><p>Ative o JavaScript para ver o calendário.</p></noscript>
+  <footer class="rodape" id="rodape"></footer>
 
-  <footer class="rodape">
-    Reprodução do Calendário Letivo 2027 da Secretaria de Educação de Jaguaruana, com ajustes em abril de 2027
-    e janeiro de 2028. Em caso de dúvida, consulte a Secretaria.
-  </footer>
-
-  <script src="dados.js"></script>
+  <script src="calendario.js"></script>
+  <script src="pdf.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

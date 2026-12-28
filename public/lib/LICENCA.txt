@@ -1,0 +1,2 @@
+pdf-lib: Copyright (c) 2019 Andrew Dillon. Licença MIT. https://github.com/Hopding/pdf-lib
+@pdf-lib/fontkit: Copyright (c) Devon Govett e Andrew Dillon. Licença MIT. https://github.com/Hopding/fontkit

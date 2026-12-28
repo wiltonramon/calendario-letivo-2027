@@ -1,0 +1,6 @@
+As fontes desta pasta são versões reduzidas ao alfabeto latino e renomeadas, como pede a licença:
+
+CalendarioTitulo: baseada na Liberation Sans (Red Hat, Inc. e Google Corporation).
+CalendarioTexto: baseada na Carlito (tyPoland Lukasz Dziedzic e Google Inc.).
+
+As originais e estas versões usam a SIL Open Font License 1.1: https://openfontlicense.org
