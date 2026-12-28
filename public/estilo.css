@@ -1,0 +1,96 @@
+:root {
+  --escuro: #465559; --verde: #2f6b6b; --faixa: #6f8f8d; --fundo: #d3dde0;
+  --texto: #1c1c1c; --linha: #8b979a;
+  --letivo: #f2d24b; --feriado: #e8504f; --jornada: #f6d9a2; --recesso: #f0a35e;
+  --inicio: #3e96d6; --ferias: #5dbdeb; --bimestre: #3fa65a; --recuperacao: #a88bc4;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font: 16px/1.4 Calibri, Carlito, "Segoe UI", Roboto, Arial, sans-serif;
+  color: var(--texto); background: #fff; max-width: 1240px; margin: 0 auto; padding: 20px 16px 32px;
+}
+.letivo { background: var(--letivo); } .feriado { background: var(--feriado); }
+.jornada { background: var(--jornada); } .recesso { background: var(--recesso); }
+.inicio { background: var(--inicio); } .ferias { background: var(--ferias); }
+.bimestre { background: var(--bimestre); } .recuperacao { background: var(--recuperacao); }
+
+.topo { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 16px 24px; }
+.marca { display: flex; align-items: center; gap: 10px; color: var(--verde); }
+.marca img { height: 60px; width: auto; }
+.secretaria { font-size: 11px; font-weight: 700; line-height: 1.3; text-align: right; text-transform: uppercase; border-right: 1px solid #9db9b8; padding-right: 10px; }
+.prefeitura { font-size: 10px; line-height: 1.1; text-transform: uppercase; }
+.prefeitura strong { display: block; font-size: 24px; text-transform: none; }
+.titulo { text-align: center; }
+h1 { font: 700 28px/1.15 Arial, Helvetica, sans-serif; text-transform: uppercase; text-wrap: balance; }
+.titulo p { font-size: 14px; margin-top: 4px; }
+.titulo a { color: inherit; }
+.acoes { display: flex; justify-content: flex-end; gap: 8px; }
+.botao {
+  font: 700 15px/1 Arial, Helvetica, sans-serif; padding: 14px 18px; border-radius: 6px; cursor: pointer;
+  border: 1px solid var(--verde); background: #fff; color: var(--verde); text-decoration: none; white-space: nowrap;
+}
+.botao.principal { background: var(--verde); color: #fff; }
+.botao:hover { background: #245454; color: #fff; }
+:focus-visible { outline: 3px solid #1d4ed8; outline-offset: 2px; }
+
+.legenda { list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 18px; margin: 20px 0; font-size: 14px; }
+.legenda li { display: flex; align-items: center; gap: 7px; }
+.legenda i { width: 22px; height: 15px; border: 1px solid var(--linha); }
+
+.meses { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+.ultimos { display: flex; flex-direction: column; gap: 20px; }
+.mes { background: var(--fundo); }
+.ultimos .mes:first-child { flex: 1; }
+h2 { font: 700 17px/1 Arial, Helvetica, sans-serif; background: var(--escuro); color: #fff; text-align: center; padding: 8px; }
+.resumo { font: 700 13px/1 Arial, Helvetica, sans-serif; text-align: center; padding: 7px; text-transform: uppercase; }
+.grade { display: grid; grid-template-columns: repeat(7, 1fr); gap: 1px; background: var(--linha); border: 1px solid var(--linha); }
+.semana { background: var(--escuro); color: #fff; font: 700 12px/1 Arial, Helvetica, sans-serif; text-align: center; padding: 6px 0; }
+.dia { font: 15px/1 Arial, Helvetica, sans-serif; color: var(--texto); text-align: center; border: 0; min-height: 34px; display: flex; align-items: center; justify-content: center; }
+.dia { background: #fff; }
+.dia.letivo { background: var(--letivo); } .dia.feriado { background: var(--feriado); }
+.dia.jornada { background: var(--jornada); } .dia.recesso { background: var(--recesso); }
+.dia.inicio { background: var(--inicio); } .dia.ferias { background: var(--ferias); }
+.dia.bimestre { background: var(--bimestre); } .dia.recuperacao { background: var(--recuperacao); }
+button.dia { cursor: pointer; }
+.dia.hoje { font-weight: 700; box-shadow: inset 0 0 0 2px var(--texto); }
+.dia.marcado { box-shadow: inset 0 0 0 3px #1d4ed8; font-weight: 700; }
+.eventos { list-style: none; padding: 8px 6px 10px; }
+.eventos li { padding: 3px 6px; border-radius: 4px; cursor: pointer; }
+.eventos li:hover { background: #e5ecee; }
+.eventos li.marcado { background: #fff; box-shadow: inset 0 0 0 2px #1d4ed8; }
+.eventos b { font-weight: 400; }
+.rodape { margin-top: 24px; font-size: 13px; color: #4b5659; text-align: center; }
+
+@media (max-width: 1020px) {
+  .topo { grid-template-columns: 1fr; justify-items: center; }
+  .meses { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 640px) {
+  .meses { grid-template-columns: minmax(0, 1fr); }
+  .dia { min-height: 44px; font-size: 16px; }
+  .legenda { display: grid; grid-template-columns: 1fr 1fr; }
+  h1 { font-size: 24px; }
+}
+
+/* Impressão: uma única folha A4 */
+@page { size: A4 portrait; margin: 7mm; }
+@media print {
+  * { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  body { position: relative; max-width: none; width: 196mm; height: 280mm; padding: 0; margin: 0; font-size: 8.2pt; line-height: 3.2mm; overflow: hidden; }
+  .topo { display: grid; grid-template-columns: 58mm 1fr 58mm; gap: 0; height: 16mm; justify-items: stretch; }
+  .acoes { display: none; }
+  .marca { gap: 1.5mm; } .marca img { height: 13mm; }
+  .secretaria { font-size: 5pt; padding-right: 1.5mm; } .prefeitura { font-size: 4pt; } .prefeitura strong { font-size: 13pt; }
+  h1 { font-size: 14pt; white-space: nowrap; } .titulo p { font-size: 8pt; margin-top: 1mm; } .titulo a { text-decoration: none; }
+  .meses { grid-template-columns: repeat(3, 63mm); justify-content: space-between; gap: 1.2mm 0; margin-top: 1mm; }
+  .ultimos { gap: 0; }
+  h2 { font-size: 9pt; padding: 0; line-height: 3.5mm; } .resumo { font-size: 7.4pt; padding: 0; line-height: 3.05mm; }
+  .grade { gap: .2mm; border-width: .2mm; }
+  .semana { font-size: 6.8pt; padding: 0; line-height: 3mm; }
+  .dia { font-size: 7.8pt; min-height: 0; height: 3.05mm; }
+  .dia.hoje { box-shadow: none; font-weight: 400; }
+  .eventos { padding: 0; } .eventos li { padding: 0 .6mm; border-radius: 0; font-size: 7.4pt; letter-spacing: -.01em; }
+  .legenda { position: absolute; left: 67.5mm; bottom: 5mm; width: 61mm; margin: 0; display: grid; grid-template-columns: 1.25fr 1fr; gap: .5mm 1mm; font-size: 6.8pt; line-height: 3mm; }
+  .legenda li { gap: 1mm; white-space: nowrap; } .legenda i { width: 5mm; height: 3mm; }
+  .rodape { position: absolute; bottom: 0; left: 0; right: 0; margin: 0; font-size: 6pt; line-height: 2.5mm; }
+}
